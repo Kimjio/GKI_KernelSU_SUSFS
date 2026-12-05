@@ -38,6 +38,8 @@ runs:
         BRAND="${{ inputs.brand_name }}"
         KEEP_KMI="${{ inputs.keep_kmi }}"
 
+        exit 0
+
         if [ -z "$BRAND" ]; then
           echo "brand_name is empty, keeping stock kernel version string"
           exit 0
